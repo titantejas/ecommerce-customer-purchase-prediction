@@ -1,0 +1,14 @@
+{
+    "accuracy": 0.7025,
+    "precision": 0.7254019292604501,
+    "recall": 0.8703703703703703,
+    "f1_score": 0.791301297790249,
+    "roc_auc": 0.7399943444865321,
+    "test_records": 2000,
+    "train_records": 8000,
+    "total_records": 10000,
+    "purchase_count": 6480,
+    "no_purchase_count": 3520,
+    "target": "Purchase",
+    "algorithm": "Logistic Regression"
+}
